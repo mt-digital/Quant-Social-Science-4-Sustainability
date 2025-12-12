@@ -31,7 +31,7 @@ book:
     pinned: true
     search: true
 
-bibliography: ~/Workspace/Writing/library.bib
+bibliography: /Users/mt/Workspace/Writing/library.bib
 
 format:
   html:
@@ -50,8 +50,3 @@ format:
     number-sections: true
     number-depth: 3
     code-tools: true
-  pdf:
-    documentclass: scrreprt
-
-
-

@@ -1,0 +1,68 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Quantitative Social Science to Shape Sustainable Futures",
+    "section": "",
+    "text": "Preface\nSustainability can be understood rather simply, contrary to its status as a buzzword: sustainable living, or a sustainable economy, does not use or require more resources from the ambient environment than can be replaced within a short period of time—like, much less than a human lifespan—without direct human intervention. The United Nations developed 17 Sustainable Development Goals (SDGs) to organize sustainability according to its various foundations. Some goals address direct human needs, like SDG 5, Gender Equality, or SDG 6, Clean Water and Sanitation. These needs must be met if we want people to be free enough to be able to engage in meaningful environmental and ecological protection, which are represented by SDGs 7, 11, 12, 13, 14, and 15. Others (SDGs 3, 4, 5, 8, 9, 10, 16, 17) identify features of organizations, institutions, and governments that can help support basic human needs and environmental protection.\nMy first move in this book is to introduce my VIBE system for organizing the UN Sustainable Development Goals: we need Vibrant Institutions that provide Basic needs so everyone can contribute to Environmental (and Ecological…and Economic) security. What we learn about one dimension of sustainability can be icnreasingly adapted or generalized for application to other dimensions. For example, a study of a public health educational interventions in rural Andean highlands of South America could reveal useful strategies for promoting coastal mangrove forest management to prevent inundation in the most climate change-impacted regions of the world like the Pacific Island nations including Fiji, Kiribati, and Vanuatu. Consolidating the concept of sustainability like this provides a motivation and foundation for similarly consolidating the social science of social change into a coherent core set of theoretical mechanistic models expressed as formal rules and logical or computational processes.\nNext I introduce a framework for studying and shaping social change: social change is either behavior change or opinion change. We have to separate these because they have very different natures, even though they are commonly treated as equivalent: behavior change is directly observable, but opinion change is not. For behavior change, one needs to be able to observe and learn to do alternative behaviors. Opinion change has no such constraint—so any Joesephine or Joe off the street can have an opinion about foreign policy, but most we would never hire as an ambassador.\n\nFollowing this introduction, I explain readers can begin to develop their own social change modeling research projects. I believe studying this early on in the course can help clarify the practice of studying and using social change for applied research in policy design, social influence campaigns, and more, before students dive in to learn the technical details required to do quantitative social science work themselves.\nThe mathematics of social change in two parts: math of behavior change and math of social change.\n\nThank you for visiting this online book. We only have so many moments in life, and I recognize you could be spending yours another way.\nWith sincere gratitude,\nMatt",
+    "crumbs": [
+      "Home",
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "Introduction.html",
+    "href": "Introduction.html",
+    "title": "1  Introduction",
+    "section": "",
+    "text": "1.1 Sustainability and Social Science",
+    "crumbs": [
+      "Home",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "Introduction.html#social-change",
+    "href": "Introduction.html#social-change",
+    "title": "1  Introduction",
+    "section": "1.2 Social Change",
+    "text": "1.2 Social Change\n\n1.2.1 Behavior Change\n\n\n1.2.2 Opinion Change",
+    "crumbs": [
+      "Home",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "Introduction.html#conclusion",
+    "href": "Introduction.html#conclusion",
+    "title": "1  Introduction",
+    "section": "1.3 Conclusion",
+    "text": "1.3 Conclusion",
+    "crumbs": [
+      "Home",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "BehaviorChange.html",
+    "href": "BehaviorChange.html",
+    "title": "5  Behavior Change Modeling and its Applications",
+    "section": "",
+    "text": "5.1 Agent-based Models of Behavior Change",
+    "crumbs": [
+      "Home",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Behavior Change Modeling and its Applications</span>"
+    ]
+  },
+  {
+    "objectID": "OpinionChange.html",
+    "href": "OpinionChange.html",
+    "title": "6  Opinion Change and its Applications",
+    "section": "",
+    "text": "6.1 Agent-based Models of Opinion Change",
+    "crumbs": [
+      "Home",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Opinion Change and its Applications</span>"
+    ]
+  }
+]
